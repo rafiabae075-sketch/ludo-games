@@ -1,0 +1,64 @@
+body{
+    display: flex;
+     align-items: center;
+    flex-direction: column;
+}
+.container{
+    background-color: aqua;
+    border: 2px solid black;
+    height: 500px;
+    width: 500px;
+    display:grid;
+    grid-template-columns: repeat(15, 1fr);
+    grid-template-rows: repeat(15, 1fr);
+
+}
+.box{
+    border: 1px solid black;
+    
+    /* display: inline-block;
+    justify-content: center;
+    align-items: center; */
+
+}
+.red ,.redcircle{
+   background-color: red;
+  
+}
+.white ,.red, .green, .blue,.yellow{
+    border-collapse: collapse;
+   border: none;
+}
+.green , .greencircle{
+    background: green;
+}
+.blue , .bluecircle{
+    background-color: blue;
+}
+.yellow , .yellowcircle{
+    background: yellow;
+}
+.starlal{
+    background: red;
+}
+.starpila{
+    background: yellow;
+}
+.starhra{
+    background: green;
+}
+.starnila{
+   background: blue;
+}
+.bluecircle{
+    border-radius: 50%;
+}
+.redcircle{
+    border-radius: 50%;
+}
+.greencircle{
+    border-radius: 50%;
+}
+.yellowcircle{
+    border-radius: 50%;
+}
